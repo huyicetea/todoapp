@@ -1,0 +1,60 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+# ==========================================
+# BACKEND (Spring Boot - Java)
+# ==========================================
+backend/target/
+backend/.mvn/
+backend/*.jar
+backend/HELP.md
+
+# Giữ lại các folder target đặc biệt trong src (theo chuẩn Spring)
+!backend/src/main/**/target/
+!backend/src/test/**/target/
+
+# ==========================================
+# FRONTEND (React - Vite/Node)
+# ==========================================
+frontend/node_modules/
+frontend/dist/
+# Tuyệt đối chặn file chứa secret key của FE
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+
+# ==========================================
+# IDE & HỆ ĐIỀU HÀNH (Chặn toàn cục)
+# ==========================================
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+*.log
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
