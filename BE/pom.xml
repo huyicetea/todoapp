@@ -9,7 +9,7 @@
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.web</groupId>
-    <artifactId>todolist</artifactId>
+    <artifactId>todoapp</artifactId>
     <version>0.0.1-SNAPSHOT</version>
     <name/>
     <description/>

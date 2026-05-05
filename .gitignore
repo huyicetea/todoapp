@@ -12,7 +12,7 @@ frontend/dist/
 frontend/.env
 frontend/.env.local
 
-# --- IDEs & Tools (Chặn toàn hệ thống) ---
+# --- IDEs & Tools  ---
 # IntelliJ
 .idea/
 *.iws
@@ -39,6 +39,6 @@ nbdist/
 .nb-gradle/
 build/
 
-# OS rác
+# OS trash
 .DS_Store
 *.log
